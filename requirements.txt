@@ -1,0 +1,31 @@
+# Core Dependencies
+# Web scraping and HTTP requests
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+selenium>=4.15.0
+
+# RSS feed parsing
+feedparser>=6.0.0
+
+# Data processing and storage
+python-dateutil>=2.8.0
+
+# Configuration and logging
+pyyaml>=6.0
+python-dotenv>=1.0.0
+loguru>=0.7.0
+
+# Rate limiting and async operations
+aiohttp>=3.8.0
+asyncio-throttle>=1.0.0
+tenacity>=8.2.0
+
+# Optional Dependencies
+# For advanced content extraction
+newspaper3k>=0.2.8
+readability-lxml>=0.8.1
+
+# For content analysis
+nltk>=3.8.1
+textstat>=0.7.0

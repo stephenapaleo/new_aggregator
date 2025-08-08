@@ -1,0 +1,58 @@
+# Example source configurations for the web scraper
+# Copy this file and customize for your specific needs
+
+global_settings:
+  storage_path: "./data"
+  json_indent: 2
+  user_agent: "Mozilla/5.0 (compatible; NewsBot/1.0)"
+  timeout: 30
+  max_concurrent: 5
+  default_rate_limit: 1.0
+  respect_robots_txt: true
+  max_retries: 3
+  retry_delay: 1.0
+  retry_exponential_base: 2.0
+  max_content_length: 1000000
+  clean_html: true
+  extract_links: true
+  log_level: "INFO"
+
+sources:
+  # Example web scraping source
+  - name: "Example News Website"
+    type: "web"
+    url: "https://example-news.com/latest"
+    rate_limit: 1.5
+    selectors:
+      title: "h1.article-title, h1.entry-title"
+      content: "div.article-content, div.entry-content, .post-content"
+      author: ".author-name, .byline, [rel='author']"
+      date: "time.published, .publish-date, .entry-date"
+    enabled: true
+    metadata:
+      use_selenium: false
+      category: "news"
+  
+  # Example RSS feed source
+  - name: "Example Tech Blog RSS"
+    type: "rss"
+    url: "https://example-tech-blog.com/feed.xml"
+    rate_limit: 0.5
+    max_items: 50
+    enabled: true
+    metadata:
+      category: "technology"
+  
+  # Example with Selenium for JavaScript-heavy site
+  - name: "JavaScript Heavy Site"
+    type: "web"
+    url: "https://spa-example.com/articles"
+    rate_limit: 2.0
+    selectors:
+      title: "h1"
+      content: ".article-body"
+      wait_for: ".article-body"  # Wait for this element to load
+    enabled: false  # Disabled by default
+    metadata:
+      use_selenium: true
+      category: "spa"
