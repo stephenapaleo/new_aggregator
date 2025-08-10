@@ -6,7 +6,7 @@ with robust error handling, rate limiting, and JSON storage capabilities.
 """
 
 __version__ = "1.0.0"
-__author__ = "NewsThingScraper"
+__author__ = "NewsScraper"
 
 from .core.web_scraper import WebScraper
 from .core.rss_scraper import RSSReader

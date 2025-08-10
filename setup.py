@@ -1,12 +1,12 @@
 """
-Setup script for NewsThingScraper package.
+Setup script for NewsScraper package.
 """
 
 from setuptools import setup, find_packages
 from pathlib import Path
 
 # Read README for long description
-readme_path = Path(__file__).parent / "README.md"
+readme_path = Path(__file__).parent / "README_news_scraper.md"
 long_description = readme_path.read_text(encoding="utf-8") if readme_path.exists() else ""
 
 # Read requirements
@@ -22,7 +22,7 @@ if requirements_path.exists():
 setup(
     name="newsthing-scraper",
     version="1.0.0",
-    author="NewsThingScraper Team",
+    author="NewsScraper Team",
     description="A comprehensive web scraper and RSS feed reader with JSON storage",
     long_description=long_description,
     long_description_content_type="text/markdown",

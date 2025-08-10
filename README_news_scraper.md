@@ -1,4 +1,4 @@
-# NewsThingScraper
+# NewsScraper
 
 A comprehensive Python web scraper and RSS feed reader with robust error handling, rate limiting, and JSON storage capabilities.
 
@@ -50,16 +50,16 @@ sources:
 
 ```bash
 # Scrape all configured sources
-python newsthing.py
+python news_scraper.py
 
 # Scrape specific source only
-python newsthing.py --source "My News Site"
+python news_scraper.py --source "My News Site"
 
 # Replace existing data instead of appending
-python newsthing.py --replace
+python news_scraper.py --replace
 
 # Show detailed statistics
-python newsthing.py --stats
+python news_scraper.py --stats
 ```
 
 ## Configuration
@@ -203,7 +203,7 @@ tail -f scraper.log
 
 # Set log level
 export SCRAPER_LOG_LEVEL=DEBUG
-python newsthing.py
+python news_scraper.py
 ```
 
 ## Development

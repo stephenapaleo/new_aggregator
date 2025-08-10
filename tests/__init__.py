@@ -1,1 +1,1 @@
-# Test package for NewsThingScraper
+# Test package for NewsScraper

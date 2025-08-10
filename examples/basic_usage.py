@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Basic usage example for NewsThingScraper.
+Basic usage example for NewsScraper.
 
 Demonstrates how to use the scraper programmatically for simple
 web scraping and RSS feed processing tasks.
@@ -151,7 +151,7 @@ async def json_storage_example():
 
 async def main():
     """Run all examples."""
-    print("NewsThingScraper - Basic Usage Examples")
+    print("NewsScraper - Basic Usage Examples")
     print("=" * 50)
     
     # Run examples

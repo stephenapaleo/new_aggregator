@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NewsThingScraper - Web Scraper and RSS Feed Reader
+NewsScraper - Web Scraper and RSS Feed Reader
 
 A comprehensive tool for scraping websites and RSS feeds with
 robust error handling, rate limiting, and JSON storage.
@@ -17,7 +17,7 @@ from scraper import WebScraper, RSSReader, JSONStorage, ScraperConfig
 from scraper.core.base_scraper import ScrapedContent
 
 
-class NewsThingScraper:
+class NewsScraper:
     """Main orchestrator for the scraping application."""
     
     def __init__(self, config_path: str = "scraper/config/sources.yaml"):
@@ -154,7 +154,7 @@ class NewsThingScraper:
 
 async def main():
     """Main entry point for the application."""
-    parser = argparse.ArgumentParser(description="NewsThingScraper - Web and RSS scraper")
+    parser = argparse.ArgumentParser(description="NewsScraper - Web and RSS scraper")
     parser.add_argument(
         "--config", 
         default="scraper/config/sources.yaml",
@@ -178,7 +178,7 @@ async def main():
     args = parser.parse_args()
     
     # Initialize scraper
-    scraper = NewsThingScraper(args.config)
+    scraper = NewsScraper(args.config)
     
     try:
         # Filter sources if specific source requested
